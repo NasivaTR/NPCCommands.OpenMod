@@ -1,0 +1,12 @@
+npcc:
+  usage: "Usage: /npcc <list | test <player> <flagId> [value] | setflag <player> <flagId> <value> | clearflag <player> <flagId>>"
+  player_not_found: "Online player '{Query}' was not found."
+  invalid_flag: "Invalid flag ID '{FlagId}'. Must be between 0 and 65535."
+  invalid_value: "Invalid flag value '{Value}'. Must be between -32768 and 32767."
+  list_header: "Loaded quest bindings: {Count}"
+  list_empty: "No quest bindings configured."
+  list_item: "#{Order} Flag {FlagId}={Target} | {Mode} | cd:{Cooldown}s | reset:{Reset} | perm:{Permission} | cmds:{CmdCount}"
+  test_none: "No bindings matched flag {FlagId}={FlagValue} for {Player}."
+  test_done: "Simulated flag {FlagId}={FlagValue} for {Player} ({Count} binding(s) evaluated)."
+  setflag_done: "Set flag {FlagId}={FlagValue} on {Player}."
+  clearflag_done: "Cleared flag {FlagId} from {Player}."

@@ -1,0 +1,25 @@
+# General
+debugMode: false
+traceExecution: false
+
+# Quest flag action bindings
+questBindings:
+  - questFlagId: 5100
+    targetValue: 1
+    matchAnyValue: false
+    runAsConsole: true
+    cooldownSeconds: 5
+    resetFlagAfterTrigger: true
+    requiredPermission: ""
+    commandLines:
+      - "say Trader arrival completed by {name}!"
+      - "give {steamid} 16"
+  - questFlagId: 5105
+    targetValue: 2
+    matchAnyValue: false
+    runAsConsole: false
+    cooldownSeconds: 0
+    resetFlagAfterTrigger: false
+    requiredPermission: ""
+    commandLines:
+      - "wallet"
