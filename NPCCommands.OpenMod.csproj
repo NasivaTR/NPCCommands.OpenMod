@@ -7,7 +7,7 @@
     <AssemblyName>NPCCommands.OpenMod</AssemblyName>
     <RootNamespace>NPCCommands.OpenMod</RootNamespace>
     <PackageId>NPCCommands.OpenMod</PackageId>
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <Authors>Nasiva</Authors>
     <Description>Unturned OpenMod plugin that automatically executes configured console or player commands when an NPC quest flag reaches a target value. Supports custom flag matching, cooldowns, optional permissions, and live config reload without requiring Cheats. Author: Nasiva | Discord: nasiva</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
